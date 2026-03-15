@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "AI Cockpit",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["electron", "."],
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
